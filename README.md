@@ -1,8 +1,8 @@
 # Claude-Quiter
 
-一键完全退出 Windows 版 Claude 客户端的批处理脚本。
+一键完全退出 Windows 版 Claude 客户端并杀死后台进程的批处理脚本。
 
-退出 Claude 后，任务管理器里经常还留着 `claude.exe` 的子进程，以及后台服务 `CoworkVMService`（`cowork-svc.exe`）等残留。这个脚本会把它们一起收干净。
+正常退出 Claude 后，通常残留 `claude.exe` 的子进程，以及后台服务 `CoworkVMService`（`cowork-svc.exe`）。此脚本将一键杀死所有Cluade有关进程
 
 ## 文件
 
